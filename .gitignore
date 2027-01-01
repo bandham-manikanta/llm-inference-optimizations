@@ -1,0 +1,13 @@
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.nsys-rep
+*.sqlite
+*.ncu-rep
+*.log
+**/results/traces/
+**/real_code_4k.jsonl
+**/real_code_4k_sglang.json
